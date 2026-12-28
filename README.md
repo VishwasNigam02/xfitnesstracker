@@ -2,6 +2,8 @@
 
 A React app for tracking the calories you eat and burn, with charts of your progress.
 
+**Live demo:** https://xfitnesstracker-pearl.vercel.app
+
 ## Features
 
 - **Daily data:** add, edit and delete entries with a date, calorie intake, calories burned and a short description.
