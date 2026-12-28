@@ -12,8 +12,6 @@ import {
 const AXIS_TEXT = { fill: "white", fontSize: 13 };
 
 function WeeklyChart({ data }) {
-  if (data.length === 0) return <p>No data from the last 7 days</p>;
-
   const description = data
     .map(
       ({ date, calorieIntake, calorieBurned }) =>

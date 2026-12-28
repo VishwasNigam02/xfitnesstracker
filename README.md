@@ -5,7 +5,7 @@ A React app for tracking the calories you eat and burn, with charts of your prog
 ## Features
 
 - **Daily data:** add, edit and delete entries with a date, calorie intake, calories burned and a short description.
-- **Weekly Health Trends:** a bar chart of the last 7 calendar days, today included. Entries for the same day are added up.
+- **Weekly Health Trends:** a bar chart of the last 7 calendar days, today included. Entries for the same day are added up, and the chart is hidden when that week has no entries.
 - **Overall Data:** a pie chart that compares all the calories eaten and burned.
 - **Recent Health Statistics:** every entry, with the newest day first.
 - **Saved data:** entries stay after a page refresh.

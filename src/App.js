@@ -12,6 +12,7 @@ function App() {
   // The record being edited, or null while adding a new one
   const [editingRecord, setEditingRecord] = useState(null);
   const addButtonRef = useRef(null);
+  const weeklyTotals = getWeeklyTotals(records);
 
   const openAddForm = () => {
     setEditingRecord(null);
@@ -61,13 +62,17 @@ function App() {
           </button>
         </div>
         <div className="weekly">
-          {records.length === 0 ? (
-            <p>No data available</p>
-          ) : (
+          {weeklyTotals.length > 0 ? (
             <>
               <h2>Weekly Health Trends</h2>
-              <WeeklyChart data={getWeeklyTotals(records)} />
+              <WeeklyChart data={weeklyTotals} />
             </>
+          ) : (
+            <p>
+              {records.length === 0
+                ? "No data available"
+                : "No data from the last 7 days"}
+            </p>
           )}
         </div>
       </section>
